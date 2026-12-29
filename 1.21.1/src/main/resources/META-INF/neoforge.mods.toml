@@ -1,0 +1,57 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="just_enough_oritech_client"
+version="${mod_version}"
+displayName="JEO - Client"
+authors="NiceClown"
+description='''
+Client-side Oritech reactor, accelerator and steam station planners with interactive 3D previews and local holograms. No server installation required.
+'''
+
+[[dependencies.just_enough_oritech_client]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.200,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.just_enough_oritech_client]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.just_enough_oritech_client]]
+    modId="oritech"
+    type="required"
+    versionRange="[1.2.10,2.0.0)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.just_enough_oritech_client]]
+    modId="jei"
+    type="optional"
+    versionRange="[19.44,20)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.just_enough_oritech_client]]
+    modId="emi"
+    type="optional"
+    versionRange="[1.1.0,2)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.just_enough_oritech_client]]
+    modId="just_enough_oritech"
+    type="incompatible"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[mixins]]
+config="just_enough_oritech_client.mixins.json"

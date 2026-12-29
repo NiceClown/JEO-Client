@@ -1,0 +1,15 @@
+build/
+run/
+.gradle/
+.idea/
+.vscode/
+logs/
+*.iml
+*.log
+verification/
+dist/
+.env
+local.properties
+*.jks
+*.keystore
+config/
